@@ -1,0 +1,90 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sven\\Desktop\\desktop2\\ST10030798_CLDV6212_POE_Final\\The Source code\\10030798_CLDV6212_POE_ConsoleApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35B185DD-0662-4BE4-910E-ACB97A2EDF86}|10030798_CLDV6212_POE_Part2_A\\10030798_CLDV6212_POE_Part2_A.csproj|c:\\users\\sven\\desktop\\desktop2\\st10030798_cldv6212_poe_final\\the source code\\10030798_cldv6212_poe_consoleapp\\10030798_cldv6212_poe_part2_a\\queuebuild.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B185DD-0662-4BE4-910E-ACB97A2EDF86}|10030798_CLDV6212_POE_Part2_A\\10030798_CLDV6212_POE_Part2_A.csproj|solutionrelative:10030798_cldv6212_poe_part2_a\\queuebuild.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B185DD-0662-4BE4-910E-ACB97A2EDF86}|10030798_CLDV6212_POE_Part2_A\\10030798_CLDV6212_POE_Part2_A.csproj|c:\\users\\sven\\desktop\\desktop2\\st10030798_cldv6212_poe_final\\the source code\\10030798_cldv6212_poe_consoleapp\\10030798_cldv6212_poe_part2_a\\validate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B185DD-0662-4BE4-910E-ACB97A2EDF86}|10030798_CLDV6212_POE_Part2_A\\10030798_CLDV6212_POE_Part2_A.csproj|solutionrelative:10030798_cldv6212_poe_part2_a\\validate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B185DD-0662-4BE4-910E-ACB97A2EDF86}|10030798_CLDV6212_POE_Part2_A\\10030798_CLDV6212_POE_Part2_A.csproj|c:\\users\\sven\\desktop\\desktop2\\st10030798_cldv6212_poe_final\\the source code\\10030798_cldv6212_poe_consoleapp\\10030798_cldv6212_poe_part2_a\\messagebuild.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B185DD-0662-4BE4-910E-ACB97A2EDF86}|10030798_CLDV6212_POE_Part2_A\\10030798_CLDV6212_POE_Part2_A.csproj|solutionrelative:10030798_cldv6212_poe_part2_a\\messagebuild.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B185DD-0662-4BE4-910E-ACB97A2EDF86}|10030798_CLDV6212_POE_Part2_A\\10030798_CLDV6212_POE_Part2_A.csproj|c:\\users\\sven\\desktop\\desktop2\\st10030798_cldv6212_poe_final\\the source code\\10030798_cldv6212_poe_consoleapp\\10030798_cldv6212_poe_part2_a\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B185DD-0662-4BE4-910E-ACB97A2EDF86}|10030798_CLDV6212_POE_Part2_A\\10030798_CLDV6212_POE_Part2_A.csproj|solutionrelative:10030798_cldv6212_poe_part2_a\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sven\\Desktop\\desktop2\\ST10030798_CLDV6212_POE_Final\\The Source code\\10030798_CLDV6212_POE_ConsoleApp\\10030798_CLDV6212_POE_Part2_A\\Program.cs",
+              "RelativeDocumentMoniker": "10030798_CLDV6212_POE_Part2_A\\Program.cs",
+              "ToolTip": "C:\\Users\\Sven\\Desktop\\desktop2\\ST10030798_CLDV6212_POE_Final\\The Source code\\10030798_CLDV6212_POE_ConsoleApp\\10030798_CLDV6212_POE_Part2_A\\Program.cs",
+              "RelativeToolTip": "10030798_CLDV6212_POE_Part2_A\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T21:42:09.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MessageBuild.cs",
+              "DocumentMoniker": "C:\\Users\\Sven\\Desktop\\desktop2\\ST10030798_CLDV6212_POE_Final\\The Source code\\10030798_CLDV6212_POE_ConsoleApp\\10030798_CLDV6212_POE_Part2_A\\MessageBuild.cs",
+              "RelativeDocumentMoniker": "10030798_CLDV6212_POE_Part2_A\\MessageBuild.cs",
+              "ToolTip": "C:\\Users\\Sven\\Desktop\\desktop2\\ST10030798_CLDV6212_POE_Final\\The Source code\\10030798_CLDV6212_POE_ConsoleApp\\10030798_CLDV6212_POE_Part2_A\\MessageBuild.cs",
+              "RelativeToolTip": "10030798_CLDV6212_POE_Part2_A\\MessageBuild.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAAAQwDIAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T21:42:09.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QueueBuild.cs",
+              "DocumentMoniker": "C:\\Users\\Sven\\Desktop\\desktop2\\ST10030798_CLDV6212_POE_Final\\The Source code\\10030798_CLDV6212_POE_ConsoleApp\\10030798_CLDV6212_POE_Part2_A\\QueueBuild.cs",
+              "RelativeDocumentMoniker": "10030798_CLDV6212_POE_Part2_A\\QueueBuild.cs",
+              "ToolTip": "C:\\Users\\Sven\\Desktop\\desktop2\\ST10030798_CLDV6212_POE_Final\\The Source code\\10030798_CLDV6212_POE_ConsoleApp\\10030798_CLDV6212_POE_Part2_A\\QueueBuild.cs",
+              "RelativeToolTip": "10030798_CLDV6212_POE_Part2_A\\QueueBuild.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T21:42:09.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Validate.cs",
+              "DocumentMoniker": "C:\\Users\\Sven\\Desktop\\desktop2\\ST10030798_CLDV6212_POE_Final\\The Source code\\10030798_CLDV6212_POE_ConsoleApp\\10030798_CLDV6212_POE_Part2_A\\Validate.cs",
+              "RelativeDocumentMoniker": "10030798_CLDV6212_POE_Part2_A\\Validate.cs",
+              "ToolTip": "C:\\Users\\Sven\\Desktop\\desktop2\\ST10030798_CLDV6212_POE_Final\\The Source code\\10030798_CLDV6212_POE_ConsoleApp\\10030798_CLDV6212_POE_Part2_A\\Validate.cs",
+              "RelativeToolTip": "10030798_CLDV6212_POE_Part2_A\\Validate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T21:42:09.442Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

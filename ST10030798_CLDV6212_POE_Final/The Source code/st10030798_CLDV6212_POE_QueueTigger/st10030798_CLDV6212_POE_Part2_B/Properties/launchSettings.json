@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "st10030798_CLDV6212_POE_Part2_B": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7122",
+      "launchBrowser": false
+    }
+  }
+}
